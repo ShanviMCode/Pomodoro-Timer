@@ -1,0 +1,167 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #ffe6f1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    color: #ff4f6c;
+}
+ 
+h1 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    color: #ff6f91;
+}
+ 
+.timer {
+    background: #ffb6c1;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    margin-bottom: 30px;
+}
+ 
+.time {
+    font-size: 5em;
+    margin-bottom: 20px;
+}
+ 
+.controls button {
+    background: #ff6f91;
+    border: none;
+    color: white;
+    font-size: 1.5em;
+    padding: 15px 30px;
+    margin: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+ 
+.controls button:hover {
+    background: #ff4f6c;
+}
+ 
+.break-time {
+    font-size: 2em;
+    color: #ff4f6c;
+    margin-top: 20px;
+}
+
+.youtube-input {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+    width: 100%;
+    text-align: center;
+}
+ 
+.youtube-input input {
+    padding: 10px;
+    font-size: 1.2em;
+    width: 300px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ff6f91;
+}
+ 
+.youtube-input button {
+    font-size: 1.5em;
+    padding: 12px 25px;
+    background-color: #ff6f91;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    width: 320px;
+}
+ 
+.youtube-input button:hover {
+    background-color: #ff4f6c;
+}
+
+.youtube-container {
+    margin-top: 30px;
+    width: 100%;
+    max-width: 560px;
+    height: 315px;
+}
+
+#youtube-url, .video-container h2 {
+    font-size: 18px;
+}
+
+label {
+    font-size: 18px;
+}
+ 
+input[type="number"] {
+    font-size: 16px;
+    padding: 5px;
+}
+
+button {
+    font-size: 16px;
+    padding: 10px 15px;
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+#task-input {
+    font-size: 16px;
+    padding: 10px;
+    margin: 5px 0;
+}
+ 
+button {
+    font-size: 16px;
+    padding: 8px 15px;
+    margin: 5px 5px;
+}
+
+#pdf-canvas {
+    border: 1px solid #ccc;
+    margin-top: 10px;
+    width: 100%;
+    height: auto;
+}
+
+.pdf-controls {
+    margin-top: 10px;
+    text-align: center;
+}
+
+#motivational-quote {
+    font-size: 22px;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+#pdf-upload {
+    font-size: 18px;
+    padding: 10px 20px;
+    margin-top: 10px;
+}
+
+#pdf-upload::before {
+    content: "No file selected";
+    font-size: 18px;
+    color: #ff4f6c;
+}
+ 
+#background-upload {
+    font-size: 18px;
+    padding: 10px 20px;
+    margin-top: 10px;
+}
+ 
+#background-upload::before {
+    content: "No file selected";
+    font-size: 18px;
+    color: #ff4f6c;
+}
